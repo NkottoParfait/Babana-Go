@@ -26,17 +26,7 @@ npm run dev
 ```
 
 
-//Je vais identifier le processus qui occupe le port 5000, puis l’arrêter proprement avant de redémarrer le backend.
 
-Ran terminal command:  ss -ltnp '( sport = :5000 )' || true
-
-Ran terminal command:  ps -fp 70049
-
-Ran terminal command:  kill 70049 && ss -ltnp '( sport = :5000 )' || true
-
-Ran terminal command:  npm --prefix /home/parfait/Bureau/PROJETS_WEB/babana_go_project/backend run dev
-
-Le problème signifie que le port `5000` était déjà occupé par une autre instance du backend.
 
 J’ai identifié le processus et arrêté l’ancien serveur. Le backend a ensuite redémarré normalement :
 
